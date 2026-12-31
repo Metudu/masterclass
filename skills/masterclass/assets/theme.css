@@ -1,0 +1,29 @@
+/* The course look. This is the only stylesheet that changes between courses.
+   Every pair marked "contrast" needs 4.5:1 in both colour schemes. */
+:root {
+  color-scheme: light dark;
+  --font-body: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-head: var(--font-body);
+  --font-ui: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-code: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --head-weight: 600;
+  --radius: 4px;
+
+  --paper: #fbfcfc;      /* page */
+  --ink: #1b2226;        /* text on paper: contrast */
+  --soft: #55626a;       /* secondary text on paper and tint: contrast */
+  --line: #cfd7da;       /* borders */
+  --tint: #edf2f3;       /* quiet background */
+  --accent: #0b6477;     /* links, buttons, highlighted parts: contrast on paper */
+  --on-accent: #ffffff;  /* text on accent: contrast */
+  --hot: #ffe9b8;        /* fill of the part a picture talks about; ink on hot: contrast */
+  --good: #1d6b3a;       /* contrast on paper */
+  --bad: #a12a1e;        /* contrast on paper */
+  --focus: #b86e00;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #14191c; --ink: #e6eaeb; --soft: #a6b1b6; --line: #3a454b; --tint: #1e262a;
+    --accent: #6cc5d8; --on-accent: #0c1719; --hot: #5a430f; --good: #74cf95; --bad: #f0897b; --focus: #f0b04a;
+  }
+}

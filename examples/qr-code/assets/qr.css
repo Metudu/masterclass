@@ -1,0 +1,26 @@
+/* QR drawings: always dark on white, also in the dark colour scheme, as on paper */
+svg .qr-paper { fill: #fff; }
+svg .qr-ink { fill: #111; }
+svg .sticker { fill: #fff; stroke: #a33b00; stroke-width: 2.5; }
+svg .stain { fill: #fff; stroke: #a33b00; stroke-width: 2.5; stroke-dasharray: 5 4; }
+svg .area { fill: none; stroke: #a33b00; stroke-width: 3; }
+svg .area-extra { fill: #ffc98a; }
+svg .spoiled { fill: #2f7fe0; fill-opacity: .5; }
+svg .aim { fill: none; stroke: #1c62b8; stroke-width: 2.5; stroke-dasharray: 4 3; }
+svg .mid { text-anchor: middle; }
+svg .cell { stroke: var(--soft); stroke-width: 1.2; fill: #fff; }
+svg .cell.on { fill: #111; }
+svg .num { font-size: 24px; font-weight: 700; text-anchor: middle; }
+
+.cover { border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem; max-width: 38rem; font-family: var(--font-ui); }
+.cover svg { max-width: 26rem; margin-inline: auto; cursor: crosshair; touch-action: manipulation; }
+.cover svg:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.cover fieldset { border: 0; padding: 0; margin: 0 0 1rem; display: flex; flex-wrap: wrap; column-gap: 1.4rem; min-width: 0; }
+.cover legend { font-weight: 700; padding: 0; float: left; width: 100%; }
+.cover label { display: flex; align-items: center; gap: .5rem; min-height: 2.5rem; font-size: 1rem; }
+.cover input { width: 1.2rem; height: 1.2rem; accent-color: var(--accent); }
+.cover input:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.cover .count { margin: 1rem 0 .3rem; font-size: 1.15rem; font-weight: 700; }
+.cover .buttons { display: flex; flex-wrap: wrap; gap: .6rem; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1.5rem; max-width: 38rem; }
+.pair figure { margin: 0; }

@@ -1,0 +1,29 @@
+/* Course look: spruce top, ebony, tortoiseshell pickguard, bronze strings.
+   Every pair marked "contrast" needs 4.5:1 in both colour schemes. */
+:root {
+  color-scheme: light dark;
+  --font-body: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-head: "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif;
+  --font-ui: "Avenir Next", Avenir, "Segoe UI", system-ui, sans-serif;
+  --font-code: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --head-weight: 700;
+  --radius: 8px;
+
+  --paper: #fcfcfa;      /* page */
+  --ink: #211c19;        /* contrast */
+  --soft: #62574f;       /* contrast */
+  --line: #d9d2c9;
+  --tint: #f2eee7;
+  --accent: #7c3a12;     /* contrast on paper */
+  --on-accent: #ffffff;  /* contrast */
+  --hot: #f7d98c;        /* ink on hot: contrast */
+  --good: #1d6b3a;       /* contrast on paper */
+  --bad: #a12a1e;        /* contrast on paper */
+  --focus: #1f6f8b;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1a1614; --ink: #efe8e0; --soft: #b9aca0; --line: #463d36; --tint: #26201c;
+    --accent: #eba66f; --on-accent: #1f120a; --hot: #6b4510; --good: #74cf95; --bad: #f0897b; --focus: #7cc4de;
+  }
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Masterclass"
+  short_description: "Learn one subject in depth, one lesson at a time"
+policy:
+  allow_implicit_invocation: false

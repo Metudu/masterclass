@@ -1,0 +1,29 @@
+/* Course look: a printed parcel label. White paper, black ink, one orange sticker.
+   Every pair marked "contrast" needs 4.5:1 in both colour schemes. */
+:root {
+  color-scheme: light dark;
+  --font-body: "Seravek", "Gill Sans Nova", Ubuntu, Calibri, "Segoe UI", system-ui, sans-serif;
+  --font-head: var(--font-body);
+  --font-ui: var(--font-body);
+  --font-code: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --head-weight: 700;
+  --radius: 2px;
+
+  --paper: #fdfdfb;      /* page */
+  --ink: #17191c;        /* contrast */
+  --soft: #555b63;       /* contrast */
+  --line: #d3d6d9;
+  --tint: #f0f1ef;
+  --accent: #a33b00;     /* contrast on paper */
+  --on-accent: #ffffff;  /* contrast */
+  --hot: #ffc98a;        /* ink on hot: contrast */
+  --good: #1d6b3a;       /* contrast on paper */
+  --bad: #a12a1e;        /* contrast on paper */
+  --focus: #1c62b8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #16181b; --ink: #e9eaec; --soft: #aab0b8; --line: #3d434b; --tint: #212429;
+    --accent: #ffa263; --on-accent: #241001; --hot: #70400f; --good: #74cf95; --bad: #f0897b; --focus: #7db4f5;
+  }
+}
